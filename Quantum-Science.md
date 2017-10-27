@@ -30,3 +30,8 @@ Teleportation of a quantum state uses the phenomenon of quantum entanglement as 
 
 It’s crucial that the teleported state is never actually copied. The fact that it is destroyed during the entanglement-enabled teleportation ensures that there is never a duplicate. The process thereby observes a fundamental principle in quantum mechanics, called no-cloning: it is impossible to make a copy of an arbitrary (unknown) quantum state5.
 
+**7.** https://phys.org/news/2017-06-quantum-zeno-effect-impacts-schroedinger.html
+You've probably heard about Schrödinger's cat, which famously is trapped in a box with a mechanism that is activated if a radioactive atom decays, releasing radiation. The act of looking in the box collapses the atom's wave function—the mathematical description of its state —from a "superposition" of states to a definite state, which either kills the cat or let's it live another day.
+
+**8.** http://physicsworld.com/cws/article/news/2017/jun/16/entanglement-distributed-over-1200-km-by-quantum-satellite
+Entanglement is a purely quantum-mechanical phenomenon whereby two or more particles can have a closer relationship than is allowed by classical physics. Entanglement plays an important role in quantum technologies such as quantum cryptography, quantum teleportation and networks for distributing quantum information. 
