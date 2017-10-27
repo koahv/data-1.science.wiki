@@ -18,4 +18,15 @@ An integral part of a quantum repeater is the ability to entangle two photons th
 
 When two particles are entangled they are connected in a spooky sense: a measurement on one immediately changes the state of the other no matter how far apart they are. Entanglement is one of the core resources needed to realise a quantum network.
 
+**5.** https://www.pddnet.com/news/2017/09/first-chip-nanoscale-optical-quantum-memory-developed
+Quantum memory stores information in a similar fashion to the way traditional computer memory does, but on individual quantum particles--in this case, photons of light. This allows it to take advantage of the peculiar features of quantum mechanics (such as superposition, in which a quantum element can exist in two distinct states simultaneously) to store data more efficiently and securely.
+
+The use of individual photons to store and transmit data has long been a goal of engineers and physicists because of their potential to carry information reliably and securely. Because photons lack charge and mass, they can be transmitted across a fiber optic network with minimal interactions with other particles.
+
+With traditional memory, information is stored by flipping billions of tiny electronic switches either on or off, representing either a 1 or a 0. That 1 or 0 is known as a bit. By contrast, quantum memory stores information via the quantum properties of individual elementary particles (in this case, a light particle). A fundamental characteristic of those quantum properties--which include polarization and orbital angular momentum--is that they can exist in multiple states at the same time. This means that a quantum bit (known as a qubit) can represent a 1 and a 0 at the same time.
+
+**6.** http://www.nature.com/news/quantum-teleportation-is-even-weirder-than-you-think-1.22321?WT.feed_name=subjects_quantum-physics
+Teleportation of a quantum state uses the phenomenon of quantum entanglement as a means of transmission. When two or more particles are entangled, their quantum states are interdependent, no matter how far apart they are. In effect, they act as a single quantum object, described by a single wavefunction — the mathematical construct that encodes all the quantum properties of the object.
+
+It’s crucial that the teleported state is never actually copied. The fact that it is destroyed during the entanglement-enabled teleportation ensures that there is never a duplicate. The process thereby observes a fundamental principle in quantum mechanics, called no-cloning: it is impossible to make a copy of an arbitrary (unknown) quantum state5.
 
