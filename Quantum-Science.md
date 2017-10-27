@@ -35,3 +35,14 @@ You've probably heard about Schrödinger's cat, which famously is trapped in a b
 
 **8.** http://physicsworld.com/cws/article/news/2017/jun/16/entanglement-distributed-over-1200-km-by-quantum-satellite
 Entanglement is a purely quantum-mechanical phenomenon whereby two or more particles can have a closer relationship than is allowed by classical physics. Entanglement plays an important role in quantum technologies such as quantum cryptography, quantum teleportation and networks for distributing quantum information. 
+
+**9.** https://www.sciencedaily.com/releases/2017/05/170526084521.htm
+Quantum computers, which are still largely hypothetical, exploit the phenomenon of quantum "superposition," or the counterintuitive ability of small particles to inhabit contradictory physical states at the same time. An electron, for instance, can be said to be in more than one location simultaneously, or to have both of two opposed magnetic orientations.
+
+Where a bit in a conventional computer can represent zero or one, a "qubit," or quantum bit, can represent zero, one, or both at the same time. It's the ability of strings of qubits to, in some sense, simultaneously explore multiple solutions to a problem that promises computational speedups.
+
+**10.** https://phys.org/news/2017-05-mystery-quantum.html
+What is a quantum computer? An ordinary computer works with bits with a single binary value, either zero or one. By contrast, a quantum bit, or qubit, can store a zero, a one, both zero and one, or an infinite number of values in between. That increases enormously the capacities of calculations.
+
+By using quantum physics in computers, scientists could also simulate chemical reactions in order to facilitate drug design and improve machine learning.
+
