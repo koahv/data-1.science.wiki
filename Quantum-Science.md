@@ -58,3 +58,6 @@ Since qubits can be correlated with each other in a way that classical bits cann
 **14.** https://www.eurekalert.org/pub_releases/2014-07/miop-sfw072314.php
 Quantum entangled particles are considered to be the basis of several promising technologies, including quantum computers and communication channels secured against tapping. Quantum entangled particles are quantum objects that can be described in terms of a common quantum state. Two quantum entangled particles can be in different places, at any distance from each other, but they still are to be considered as a whole. 
 
+**15.** https://www.eurekalert.org/pub_releases/2014-07/cu-tqc072814.php
+According to the law of quantum physics, particles can be in different physical states at the same time. If, for example, a beam of neutrons is divided into two beams using a silicon crystal, it can be shown that the individual neutrons do not have to decide which of the two possible paths they choose. Instead, they can travel along both paths at the same time in a quantum superposition.
+
