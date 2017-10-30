@@ -46,3 +46,15 @@ What is a quantum computer? An ordinary computer works with bits with a single b
 
 By using quantum physics in computers, scientists could also simulate chemical reactions in order to facilitate drug design and improve machine learning.
 
+**11.** https://phys.org/news/2014-06-d-wave-predecessors-simulated-quantum-annealing.html
+Quantum algorithms show several benefits over classical ones. One strong example suggested by Shor in 1994 is the ability to factor numbers which can be effectively done on a quantum computer but is very hard on a classical computer.
+
+**12.** https://phys.org/news/2014-06-compressive-approach-quantum.html
+In quantum physics, momentum and position are an example of conjugate variables. This means they are connected by Heisenberg's Uncertainty Principle, which says that both quantities cannot be simultaneously measured precisely.
+
+**13.** https://www.sciencedaily.com/releases/2015/05/150505111932.htm
+Since qubits can be correlated with each other in a way that classical bits cannot, they allow a new sort of massively parallel computation, but only if many qubits at a time can be produced and controlled.
+
+**14.** https://www.eurekalert.org/pub_releases/2014-07/miop-sfw072314.php
+Quantum entangled particles are considered to be the basis of several promising technologies, including quantum computers and communication channels secured against tapping. Quantum entangled particles are quantum objects that can be described in terms of a common quantum state. Two quantum entangled particles can be in different places, at any distance from each other, but they still are to be considered as a whole. 
+
